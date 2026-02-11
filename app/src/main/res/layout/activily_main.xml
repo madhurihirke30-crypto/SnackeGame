@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+  android:background="@drawable/ic_launcher_background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="10dp">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weigth="1"/>
+
+    <ImageButton
+        android:layout_width="wrap_content"
+        android:layout_height="161dp"
+        android:background="@drawable/play"
+        android:contentDescription="Play Now"
+        android:onClick="play" />
+
+    <TextView
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_narginTop="5dp"
+        android:onClick="play"
+        android:text="play now"
+        android:textColor="@android:color/holo_blue_dark"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weigth="1"/>
+    <com.google.android.gns.AdView
+      xmlns:ads="http://schenas.android.con/apk/res.auto"
+
+      android:id="@+id/adViewManactivity"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+        app:adSize="BANNER"
+        app:adUnitId="@string/banner_adunit_id" >
+    </com.google.android.gns.AdView>
+
+</LinearLayout>
+
